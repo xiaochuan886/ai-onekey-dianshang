@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data
+backend/data/
+*.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Browser data
+.uploader/browser-data/
+
+# Env
+backend/.env
+
+# OS
+.DS_Store
+
+# ZCode IDE
+.zcode/
+
+# Skills reference (not part of this project)
+skills/
+
+# social-auto-upload runtime data
+uploader/social-auto-upload/cookies/
+uploader/social-auto-upload/media/
+uploader/social-auto-upload/videos/
+uploader/social-auto-upload/db/
+uploader/social-auto-upload/sau_backend/
+uploader/social-auto-upload/__pycache__/
+uploader/social-auto-upload/conf.py
+
+# Egg info
+*.egg-info/

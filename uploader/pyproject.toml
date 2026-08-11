@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onekey-uploader"
+version = "0.1.0"
+description = "Browser automation for Taobao upload"
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.40",
+]
+
+[project.scripts]
+onekey-upload = "taobao:main"
